@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Premium Outer Ribbon / Wings Base (Sky Blue) -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M 54,58 C 45,54 32,42 32,29 C 38,26 47,32 49,40 C 50,32 51,22 44,16 C 51,16 54,28 54,42 Z" />
+
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M 54,58 C 63,54 76,42 76,29 C 70,26 61,32 59,40 C 58,32 57,22 64,16 C 57,16 54,28 54,42 Z" />
+
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M 54,58 C 50,62 41,66 41,73 C 41,78 48,80 54,73 C 60,80 67,78 67,73 C 67,66 58,62 54,58 Z" />
+
+    <!-- Inner Wing / Ribbon Deep Shadow Layer (Midnight Black) -->
+    <path
+        android:fillColor="#05070B"
+        android:pathData="M 54,55 C 47,51 35,41 35,30 C 39,28 46,33 48,39 C 49,32 50,24 45,19 C 50,19 53,29 53,41 Z" />
+
+    <path
+        android:fillColor="#05070B"
+        android:pathData="M 54,55 C 61,51 73,41 73,30 C 69,28 62,33 60,39 C 59,32 58,24 63,19 C 58,19 55,29 55,41 Z" />
+
+    <path
+        android:fillColor="#05070B"
+        android:pathData="M 54,56 C 51,59 44,63 44,70 C 44,74 49,76 54,70 C 59,76 64,74 64,70 C 64,63 57,59 54,56 Z" />
+
+    <!-- Center Wing Highlight (Sky Blue Accent Strokes) -->
+    <path
+        android:strokeColor="#80E0F2FE"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 37,29 C 40,32 46,35 48,40 M 71,29 C 68,32 62,35 60,40" />
+
+    <!-- Elegant Floating 4-Pointed Center Star (Sky Blue Glow + White Core) -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M 54,32 Q 54,38 48,38 Q 54,38 54,44 Q 54,38 60,38 Q 54,38 54,32 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 54,34 Q 54,38 51,38 Q 54,38 54,42 Q 54,38 57,38 Q 54,38 54,34 Z" />
+
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "DevRouter Workspace Manager",
+  "description": "A developer portal and real-time port router simulator for Nix & Node.js workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
